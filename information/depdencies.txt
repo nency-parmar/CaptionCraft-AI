@@ -1,0 +1,9 @@
+pip install fastapi uvicorn pillow torch torchvision python-multipart pymongo
+
+Backend Run : uvicorn main:app --reload
+http://127.0.0.1:8000/docs
+
+You’ll see Swagger UI
+    - Test /generate-caption/ by uploading image
+
+Frontend Run : npm run dev
